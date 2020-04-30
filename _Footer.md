@@ -1,1 +1,0 @@
-build your amasing app with a beautiful page loader! 😉
